@@ -1,0 +1,51 @@
+model,segment_type,segment_value,n_samples,mae,rmse,medae,r2,mean_bias
+Median Baseline,temp_regime,10–30 K (Conventional),12,17.7617,18.4799,19.12,-12.1202,-17.7617
+Median Baseline,temp_regime,30–77 K (Intermediate),6,62.4533,62.8469,63.17,-79.0964,-62.4533
+Median Baseline,temp_regime,< 10 K (Low-Tc),42,3.0369,3.5628,3.415,-0.982,2.5078
+Median Baseline,temp_regime,>= 77 K (High-Tc / LN2),7,74.9057,74.9476,73.62,-894.4965,-74.9057
+Median Baseline,number_of_elements,1,10,1.037,1.3596,0.93,-1.391,1.037
+Median Baseline,number_of_elements,3,23,3.8891,4.2555,4.52,-1.8979,3.4439
+Median Baseline,number_of_elements,4,15,15.0267,16.631,17.12,-1.8443,-13.392
+Median Baseline,number_of_elements,5,19,48.1332,57.6129,65.22,-2.0243,-47.1353
+Median Baseline,group_support,Medium (6–20),61,20.0546,33.2871,5.28,-0.3331,-16.6389
+Median Baseline,group_support,Small (2–5),6,2.7367,3.1485,2.955,-0.2253,1.35
+Ridge,temp_regime,10–30 K (Conventional),12,8.9722,10.1801,9.4653,-2.9815,-8.7197
+Ridge,temp_regime,30–77 K (Intermediate),6,9.852,10.9691,9.444,-1.44,-6.2935
+Ridge,temp_regime,< 10 K (Low-Tc),42,9.6595,14.0717,5.835,-29.9174,3.889
+Ridge,temp_regime,>= 77 K (High-Tc / LN2),7,17.5944,18.1214,17.8118,-51.352,-17.5944
+Ridge,number_of_elements,1,10,5.343,5.4149,5.45,-36.9271,-5.343
+Ridge,number_of_elements,3,23,10.234,15.5043,3.88,-37.4656,7.3679
+Ridge,number_of_elements,4,15,12.6509,15.2557,13.1894,-1.3933,-1.5026
+Ridge,number_of_elements,5,19,11.4243,13.1142,12.076,0.8433,-10.3006
+Ridge,group_support,Medium (6–20),61,9.6214,12.8648,6.23,0.8009,-3.4583
+Ridge,group_support,Small (2–5),6,18.1224,20.3511,18.1311,-50.1897,18.1224
+Gradient Boosting,temp_regime,10–30 K (Conventional),12,14.3654,15.2456,15.0192,-7.9295,-14.2019
+Gradient Boosting,temp_regime,30–77 K (Intermediate),6,12.93,15.8709,12.2209,-4.108,-11.0423
+Gradient Boosting,temp_regime,< 10 K (Low-Tc),42,10.3433,12.7179,11.4913,-24.2549,9.0865
+Gradient Boosting,temp_regime,>= 77 K (High-Tc / LN2),7,22.1453,22.4327,22.3599,-79.2255,-22.1453
+Gradient Boosting,number_of_elements,1,10,2.2295,2.3966,2.3365,-6.4298,-2.2295
+Gradient Boosting,number_of_elements,3,23,10.7081,12.4046,11.5963,-23.6225,10.3519
+Gradient Boosting,number_of_elements,4,15,16.026,16.992,15.262,-1.9691,-6.8278
+Gradient Boosting,number_of_elements,5,19,17.3909,18.763,18.5169,0.6792,-6.4969
+Gradient Boosting,group_support,Medium (6–20),61,12.4198,14.6024,12.1131,0.7435,-1.5057
+Gradient Boosting,group_support,Small (2–5),6,13.6317,16.3773,14.2776,-32.1505,13.6317
+Plain MLP,temp_regime,10–30 K (Conventional),12,19.9351,20.578,21.291,-15.2685,-19.9351
+Plain MLP,temp_regime,30–77 K (Intermediate),6,64.5728,64.9534,65.2886,-84.5557,-64.5728
+Plain MLP,temp_regime,< 10 K (Low-Tc),42,2.2608,2.5429,2.2886,-0.0097,0.176
+Plain MLP,temp_regime,>= 77 K (High-Tc / LN2),7,77.0284,77.0691,75.7447,-945.9122,-77.0284
+Plain MLP,number_of_elements,1,10,1.5329,1.6578,1.5124,-2.555,-1.4054
+Plain MLP,number_of_elements,3,23,2.5686,2.7356,2.6997,-0.1975,1.114
+Plain MLP,number_of_elements,4,15,16.3184,18.4253,19.2968,-2.4911,-15.5777
+Plain MLP,number_of_elements,5,19,49.5592,59.3616,67.335,-2.2107,-49.2824
+Plain MLP,group_support,Medium (6–20),61,20.3989,34.4014,3.1197,-0.4238,-18.9033
+Plain MLP,group_support,Small (2–5),6,2.7455,2.9888,2.3856,-0.1041,-0.894
+Residual MLP,temp_regime,10–30 K (Conventional),12,17.2441,17.9862,18.5905,-11.4285,-17.2441
+Residual MLP,temp_regime,30–77 K (Intermediate),6,61.631,62.0313,62.358,-77.031,-61.631
+Residual MLP,temp_regime,< 10 K (Low-Tc),42,3.1438,3.7008,3.1745,-1.1385,2.2396
+Residual MLP,temp_regime,>= 77 K (High-Tc / LN2),7,74.0769,74.1189,72.7867,-874.8041,-74.0769
+Residual MLP,number_of_elements,1,10,1.0377,1.1796,1.3,-0.8,-0.7864
+Residual MLP,number_of_elements,3,23,4.0426,4.4544,4.62,-2.175,3.6801
+Residual MLP,number_of_elements,4,15,14.6605,16.2046,16.6402,-1.7003,-12.9301
+Residual MLP,number_of_elements,5,19,47.5805,56.9352,64.4377,-1.9536,-46.5274
+Residual MLP,group_support,Medium (6–20),61,19.8458,32.8776,5.5296,-0.3005,-16.5748
+Residual MLP,group_support,Small (2–5),6,2.7837,3.2367,2.9006,-0.2949,1.6448

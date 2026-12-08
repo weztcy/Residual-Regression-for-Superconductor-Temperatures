@@ -1,0 +1,10 @@
+{
+  "method": "split_conformal_abs_residual",
+  "calibrated_on": "val",
+  "target_coverage": 0.9,
+  "finite_sample_quantile_level": 0.900429,
+  "q90_abs_error_K": 20.0487,
+  "nominal_half_width_K": 20.0487,
+  "val_empirical_coverage": 0.9004,
+  "test_empirical_coverage": 0.8514
+}

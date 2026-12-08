@@ -1,0 +1,414 @@
+row_index,group_id,element_set,material,feature_hash,group_size,group_support_bucket,temp_regime,split,number_of_elements,critical_temp
+1365,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.925Zn0.075O,8faf5ca558d6cc24,11,Medium (6–20),10–30 K (Conventional),train,5,27.0
+1706,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.97Zn0.03O,d4edc584fe31f722,11,Medium (6–20),30–77 K (Intermediate),train,5,70.6
+1707,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.895Zn0.105O,a57eb809a8c10f78,11,Medium (6–20),10–30 K (Conventional),train,5,25.4
+1763,GRP-0142,O|Ca|Cu|Sr|Y|In|Pb,In0.5Pb0.5Sr2Y0.5Ca0.5Cu2O,42607e7964368de9,4,Small (2–5),30–77 K (Intermediate),train,7,36.0
+1764,GRP-0142,O|Ca|Cu|Sr|Y|In|Pb,In0.4Pb0.6Sr2Y0.5Ca0.5Cu2O,2fcf535977cd80fb,4,Small (2–5),30–77 K (Intermediate),train,7,47.0
+1765,GRP-0142,O|Ca|Cu|Sr|Y|In|Pb,In0.3Pb0.7Sr2Y0.5Ca0.5Cu2O,9022c388138f8864,4,Small (2–5),30–77 K (Intermediate),train,7,40.0
+1997,GRP-0170,O|Cu|Zn|Ba|La,La1.9Ba0.1Cu0.99Zn0.01O4,4e5429dabb8981cd,4,Small (2–5),< 10 K (Low-Tc),train,5,9.8
+1998,GRP-0170,O|Cu|Zn|Ba|La,La1.84Ba0.16Cu0.99Zn0.01O4,66b001268d6615a7,4,Small (2–5),10–30 K (Conventional),train,5,12.4
+1999,GRP-0170,O|Cu|Zn|Ba|La,La1.82Ba0.18Cu0.99Zn0.01O4,b4924fd1cb1864f0,4,Small (2–5),10–30 K (Conventional),train,5,13.9
+2000,GRP-0170,O|Cu|Zn|Ba|La,La1.7Ba0.3Cu0.99Zn0.01O4,3e5add1522d2f032,4,Small (2–5),< 10 K (Low-Tc),train,5,5.0
+2084,GRP-0191,O|Ca|Cu|Nd|Bi,Bi2Ca2.5Nd0.5Cu2O8.43,de68155f2cdabc54,2,Small (2–5),30–77 K (Intermediate),train,5,33.5
+2086,GRP-0193,O|Ca|Cu|Eu|Bi,Bi2Ca2.5Eu0.5Cu2O8.31,7b7526321f7a19d5,2,Small (2–5),< 10 K (Low-Tc),train,5,7.0
+2145,GRP-0191,O|Ca|Cu|Nd|Bi,Bi2Nd0.5Ca2.5Cu2O,cee35824282c6aaf,2,Small (2–5),30–77 K (Intermediate),train,5,43.5
+2147,GRP-0193,O|Ca|Cu|Eu|Bi,Bi2Eu0.5Ca2.5Cu2O,de99416da5f136e7,2,Small (2–5),30–77 K (Intermediate),train,5,31.5
+2157,GRP-0142,O|Ca|Cu|Sr|Y|In|Pb,In0.2Pb0.55Sr2Ca0.5Y0.5Cu2.25O7,8289d29649a16607,4,Small (2–5),30–77 K (Intermediate),train,7,60.0
+2585,GRP-0345,O|Ca|Cu|Ba|Er,Ca1Ba1Er1Cu3O7,d01bd0142b26dc83,13,Medium (6–20),30–77 K (Intermediate),test,5,66.0
+2918,GRP-0588,O|Cu|Sr|Ba|Sm,Sm1Ba1Sr1Cu3O6.94,c092ac4a6be58006,2,Small (2–5),>= 77 K (High-Tc / LN2),train,5,80.0
+2956,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.9Pr0.95Ce0.15Cu1O4,abe2a6a8a536ad65,13,Medium (6–20),< 10 K (Low-Tc),val,5,0.001
+2957,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.71Pr1.14Ce0.15Cu1O4,a5b21d2ac508ed45,13,Medium (6–20),< 10 K (Low-Tc),val,5,8.1
+2958,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.51Pr1.34Ce0.15Cu1O1,5f1d7520ec93237d,13,Medium (6–20),10–30 K (Conventional),val,5,12.1
+2959,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.32Pr1.53Ce0.15Cu1O4,d54c3beb78426553,13,Medium (6–20),10–30 K (Conventional),val,5,13.6
+2960,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.12Pr1.73Ce0.15Cu1O4,ec52298db69aca1e,13,Medium (6–20),10–30 K (Conventional),val,5,15.8
+2961,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.07Pr1.78Ce0.15Cu1O4,6e91ffe5dae15881,13,Medium (6–20),10–30 K (Conventional),val,5,17.4
+2962,GRP-0294,O|Cu|Ce|Pr|Gd,Gd0.02Pr1.83Ce0.15Cu1O4,be4cb6b94508f447,13,Medium (6–20),10–30 K (Conventional),val,5,18.5
+3017,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.98Zn0.02O7,4febc4e88a0c80eb,11,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,86.0
+3335,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.95Ce0.05Cu2O8,19dcab983084ef46,10,Medium (6–20),>= 77 K (High-Tc / LN2),val,6,80.0
+3336,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.9Ce0.1Cu2O8,6fef103646a77199,10,Medium (6–20),30–77 K (Intermediate),val,6,75.455
+3337,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.8Ce0.2Cu2O8,ca0f8bb093ec1f31,10,Medium (6–20),10–30 K (Conventional),val,6,17.0
+3431,GRP-0345,O|Ca|Cu|Ba|Er,Er0.95Ca0.05Ba2Cu3O6.935,9b7d41def9fee21c,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,86.0
+3432,GRP-0345,O|Ca|Cu|Ba|Er,Er0.9Ca0.1Ba2Cu3O6.93,0bed8e417509933b,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,82.5
+3433,GRP-0345,O|Ca|Cu|Ba|Er,Er0.85Ca0.15Ba2Cu3O6.93,af63b816fed84c56,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,79.5
+3434,GRP-0345,O|Ca|Cu|Ba|Er,Er0.8Ca0.2Ba2Cu3O6.91,fb065526c59475cf,13,Medium (6–20),30–77 K (Intermediate),test,5,76.5
+3435,GRP-0345,O|Ca|Cu|Ba|Er,Er0.75Ca0.25Ba2Cu3O6.88,8a65d180a43d219b,13,Medium (6–20),30–77 K (Intermediate),test,5,67.5
+3436,GRP-0345,O|Ca|Cu|Ba|Er,Er0.7Ca0.3Ba2Cu3O6.83,6e33320f7684c454,13,Medium (6–20),30–77 K (Intermediate),test,5,55.7
+3586,GRP-0359,O|Cu|Sr|Sm|Bi,Bi2Sr1.6Sm0.4Cu1O6.3,6b9ba276d35f10b6,4,Small (2–5),10–30 K (Conventional),train,5,17.0
+3590,GRP-0359,O|Cu|Sr|Sm|Bi,Bi2Sr1.3Sm0.7Cu1O6.405,ed24a5851a37412b,4,Small (2–5),< 10 K (Low-Tc),train,5,8.0
+4824,GRP-0345,O|Ca|Cu|Ba|Er,Er0.99Ca0.01Ba2Cu4O8,a670eb7c77c37f02,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,79.3
+4825,GRP-0345,O|Ca|Cu|Ba|Er,Er0.97Ca0.03Ba2Cu4O8,c579131418f1139d,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,80.0
+4826,GRP-0345,O|Ca|Cu|Ba|Er,Er0.95Ca0.05Ba2Cu4O8,72d0d22695904a26,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,83.2
+4937,GRP-0359,O|Cu|Sr|Sm|Bi,Bi1.95Sr1.65Sm0.4Cu1O6,dd338e70524b3068,4,Small (2–5),10–30 K (Conventional),train,5,19.5
+5080,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.9Ce0.1Cu2O8,6fef103646a77199,10,Medium (6–20),>= 77 K (High-Tc / LN2),val,6,90.0
+5081,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.8Ce0.2Cu2O8,ca0f8bb093ec1f31,10,Medium (6–20),>= 77 K (High-Tc / LN2),val,6,81.0
+5082,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.7Ce0.3Cu2O8,639745d1c1f7febf,10,Medium (6–20),>= 77 K (High-Tc / LN2),val,6,78.0
+5083,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.6Ce0.4Cu2O8,ac76d312cbf6450f,10,Medium (6–20),30–77 K (Intermediate),val,6,71.0
+5084,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.5Ce0.5Cu2O8,8c0b420d4a64e46a,10,Medium (6–20),30–77 K (Intermediate),val,6,60.0
+5561,GRP-0587,O|Ca|Cr|Cu|Sr,Cu6.5Sr2Ca5Cr0.5O15.17,d406b94a69406898,6,Medium (6–20),30–77 K (Intermediate),train,5,32.0
+5562,GRP-0587,O|Ca|Cr|Cu|Sr,Cu7.5Sr2Ca6Cr0.5O17.1,c1b09b35c4095c55,6,Medium (6–20),10–30 K (Conventional),train,5,10.0
+5563,GRP-0587,O|Ca|Cr|Cu|Sr,Cu2.5Sr2Ca1Cr0.5O7.5,35c72a1e3d9bfc74,6,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,81.0
+5564,GRP-0587,O|Ca|Cr|Cu|Sr,Cu3.5Sr2Ca2Cr0.5O9.55,11ba558ee3030d9a,6,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,103.0
+5565,GRP-0587,O|Ca|Cr|Cu|Sr,Cu4.5Sr2Ca3Cr0.5O11.45,4e2c5e08e232ccce,6,Medium (6–20),30–77 K (Intermediate),train,5,71.0
+5566,GRP-0587,O|Ca|Cr|Cu|Sr,Cu5.5Sr2Ca4Cr0.5O13.35,873bf8bca325bcf0,6,Medium (6–20),30–77 K (Intermediate),train,5,65.0
+5569,GRP-0588,O|Cu|Sr|Ba|Sm,Sm1Ba1.5Sr0.5Cu3O7,de61735848cc84d1,2,Small (2–5),30–77 K (Intermediate),train,5,70.7
+6683,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,1.31
+6684,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,1.0
+6685,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,1.1
+6720,GRP-0690,O|Cu|Y|Ba|La|Pr,Y0.5625La0.3375Pr0.1Ba2Cu3O7,f00d0296001c7f0d,5,Small (2–5),30–77 K (Intermediate),val,6,63.7
+6721,GRP-0690,O|Cu|Y|Ba|La|Pr,Y0.5La0.3Pr0.2Ba2Cu3O7,7cb4430539555256,5,Small (2–5),30–77 K (Intermediate),val,6,44.8
+6722,GRP-0690,O|Cu|Y|Ba|La|Pr,Y0.4375La0.2625Pr0.3Ba2Cu3O7,9c3481a74ee35a41,5,Small (2–5),10–30 K (Conventional),val,6,28.9
+6724,GRP-0690,O|Cu|Y|Ba|La|Pr,Y0.5625La0.3375Pr0.1Ba2Cu3O7,f00d0296001c7f0d,5,Small (2–5),30–77 K (Intermediate),val,6,40.0
+6725,GRP-0690,O|Cu|Y|Ba|La|Pr,Y0.5La0.3Pr0.2Ba2Cu3O7,7cb4430539555256,5,Small (2–5),10–30 K (Conventional),val,6,21.0
+6753,GRP-0691,O|Cu|Y|Ce|Eu,Eu1.84075Y0.00925Ce0.15Cu1O4,49c4958a05e32ed6,2,Small (2–5),< 10 K (Low-Tc),train,5,5.2
+6754,GRP-0691,O|Cu|Y|Ce|Eu,Eu1.8315Y0.0185Ce0.15Cu1O4,50c960c5e58b4d30,2,Small (2–5),< 10 K (Low-Tc),train,5,4.3
+6755,GRP-0294,O|Cu|Ce|Pr|Gd,Pr1.665Gd0.185Ce0.15Cu1O4,c6bd13efc08a51c4,13,Medium (6–20),10–30 K (Conventional),val,5,15.5
+6756,GRP-0294,O|Cu|Ce|Pr|Gd,Pr1.48Gd0.37Ce0.15Cu1O4,3eeb7bc259b3dbcb,13,Medium (6–20),10–30 K (Conventional),val,5,14.5
+6757,GRP-0294,O|Cu|Ce|Pr|Gd,Pr1.295Gd0.555Ce0.15Cu1O4,bc35b92bc2da94c8,13,Medium (6–20),10–30 K (Conventional),val,5,13.5
+6758,GRP-0294,O|Cu|Ce|Pr|Gd,Pr1.11Gd0.74Ce0.15Cu1O4,ad879737d3a2277f,13,Medium (6–20),10–30 K (Conventional),val,5,12.5
+6759,GRP-0294,O|Cu|Ce|Pr|Gd,Pr0.925Gd0.925Ce0.15Cu1O4,255cf8f7f5f16671,13,Medium (6–20),< 10 K (Low-Tc),val,5,9.5
+6760,GRP-0294,O|Cu|Ce|Pr|Gd,Pr0.74Gd1.11Ce0.15Cu1O4,7771ac0425b4e246,13,Medium (6–20),< 10 K (Low-Tc),val,5,7.5
+6953,GRP-0703,O|Cu|Ga|Ba|Eu,Eu1Ba2Cu2.95Ga0.05O6.78,dffa2f1c31a70ab7,4,Small (2–5),>= 77 K (High-Tc / LN2),train,5,79.0
+6954,GRP-0703,O|Cu|Ga|Ba|Eu,Eu1Ba2Cu2.9Ga0.1O6.74,552bab12e082bd58,4,Small (2–5),30–77 K (Intermediate),train,5,52.0
+6955,GRP-0703,O|Cu|Ga|Ba|Eu,Eu1Ba2Cu2.85Ga0.15O6.76,ea81c5778bc59359,4,Small (2–5),30–77 K (Intermediate),train,5,43.0
+6956,GRP-0703,O|Cu|Ga|Ba|Eu,Eu1Ba2Cu2.8Ga0.2O6.63,53687276c59895a1,4,Small (2–5),10–30 K (Conventional),train,5,14.0
+7182,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.98Ga0.02O7,60319ade0ad47b0a,7,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,80.2
+7184,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.96Ga0.04O7,c3375a2544457ada,7,Medium (6–20),30–77 K (Intermediate),train,5,60.6
+7185,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.95Ga0.05O7,4581c476fd6ff39b,7,Medium (6–20),30–77 K (Intermediate),train,5,60.0
+7186,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.94Ga0.06O7,b4c2372dec2d1265,7,Medium (6–20),30–77 K (Intermediate),train,5,56.2
+7187,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.93Ga0.07O7,ea1fe8b9d8a228c2,7,Medium (6–20),30–77 K (Intermediate),train,5,52.0
+7188,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.92Ga0.08O7,49777225fa3f176b,7,Medium (6–20),30–77 K (Intermediate),train,5,52.4
+7190,GRP-0708,O|Cu|Ga|Nb|Ba,Nb1Ba2Cu2.9Ga0.1O7,831641d58f4dc596,7,Medium (6–20),30–77 K (Intermediate),train,5,42.6
+7379,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.97Sn0.03,7b77bd70d02806c2,9,Medium (6–20),< 10 K (Low-Tc),val,4,1.86
+7380,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.94Sn0.06,73860cff7ac6d507,9,Medium (6–20),< 10 K (Low-Tc),val,4,1.57
+7381,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.88Sn0.12,d57ff628507255a0,9,Medium (6–20),< 10 K (Low-Tc),val,4,0.93
+7426,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,0.96
+7559,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.99Zn0.01O7,ed184d3010a035bd,11,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,91.3
+7560,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.98Zn0.02O7,4febc4e88a0c80eb,11,Medium (6–20),>= 77 K (High-Tc / LN2),train,5,86.3
+7561,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.96Zn0.04O7,f6a045f991652ca9,11,Medium (6–20),30–77 K (Intermediate),train,5,74.8
+7562,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.94Zn0.06O7,9cce712865563daa,11,Medium (6–20),30–77 K (Intermediate),train,5,65.9
+7563,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.92Zn0.08O7,bb2d614c8456253f,11,Medium (6–20),30–77 K (Intermediate),train,5,54.1
+7564,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.9Zn0.1O7,495d3e2997a43c56,11,Medium (6–20),30–77 K (Intermediate),train,5,47.4
+7565,GRP-0137,O|Cu|Zn|Ba|Eu,Eu1Ba2Cu2.85Zn0.15O7,d1a65c43ddcfbe25,11,Medium (6–20),30–77 K (Intermediate),train,5,33.6
+7635,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.9Ce0.1Cu2O8,6fef103646a77199,10,Medium (6–20),30–77 K (Intermediate),val,6,52.0
+7636,GRP-0334,O|Ca|Cu|Sr|Ce|Bi,Bi2Sr2Ca0.8Ce0.2Cu2O8,ca0f8bb093ec1f31,10,Medium (6–20),10–30 K (Conventional),val,6,25.0
+8990,GRP-0685,O|Cd|Re,Cd2Re2O7.1,d11d707c131a1b52,8,Medium (6–20),< 10 K (Low-Tc),test,3,1.0
+8995,GRP-0823,O|Ca|Cu|Ba|Yb,Yb0.99Ca0.01Ba2Cu4O,8ad830c929e465d1,3,Small (2–5),>= 77 K (High-Tc / LN2),train,5,80.0
+8996,GRP-0823,O|Ca|Cu|Ba|Yb,Yb0.95Ca0.05Ba2Cu4O,18050e5dccec1754,3,Small (2–5),>= 77 K (High-Tc / LN2),train,5,81.0
+8997,GRP-0823,O|Ca|Cu|Ba|Yb,Yb0.9Ca0.1Ba2Cu4O,f0cc5bad2a5e7a4a,3,Small (2–5),>= 77 K (High-Tc / LN2),train,5,83.0
+9237,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,0.98
+9250,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,1.4
+9415,GRP-0855,O|S|Ca|Cu|Sr|Nd|Pb|Bi,Bi0.8Pb0.1S0.1Sr2Ca0.7Nd0.3Cu2O6.95,ef7d8d86efe81615,4,Small (2–5),30–77 K (Intermediate),train,8,75.0
+9416,GRP-0855,O|S|Ca|Cu|Sr|Nd|Pb|Bi,Bi0.6Pb0.2S0.2Sr2Ca0.7Nd0.3Cu2O6.95,484e9d865bb61997,4,Small (2–5),>= 77 K (High-Tc / LN2),train,8,80.0
+9417,GRP-0855,O|S|Ca|Cu|Sr|Nd|Pb|Bi,Bi0.5Pb0.25S0.25Sr2Ca0.7Nd0.3Cu2O6.97,e52bdac54309ead8,4,Small (2–5),30–77 K (Intermediate),train,8,75.0
+9418,GRP-0855,O|S|Ca|Cu|Sr|Nd|Pb|Bi,Bi0.2Pb0.4S0.4Sr2Ca0.7Nd0.3Cu2O6.99,6f8d34663841a053,4,Small (2–5),>= 77 K (High-Tc / LN2),train,8,78.0
+9645,GRP-0888,O|Cu|Sr|Ru|La|Eu,Ru1Sr1.98La0.02Eu1Cu2O8,c5686251728c5d2c,2,Small (2–5),10–30 K (Conventional),train,6,14.0
+9646,GRP-0888,O|Cu|Sr|Ru|La|Eu,Ru1Sr1.94La0.06Eu1Cu2O8,1b0cd676713e7181,2,Small (2–5),< 10 K (Low-Tc),train,6,7.0
+10016,GRP-0685,O|Cd|Re,Cd2Re2O7,c4f2203a03c97067,8,Medium (6–20),< 10 K (Low-Tc),test,3,0.97
+10100,GRP-0955,O|Ca|Cu|Sr|Pr|Hg,Hg0.4Pr0.8Sr2.4Ca0.4Cu2O6,b4e8960187fa5f29,3,Small (2–5),30–77 K (Intermediate),train,6,74.0
+10101,GRP-0955,O|Ca|Cu|Sr|Pr|Hg,Hg0.4Pr1.1Sr2Ca0.5Cu2O7.9,432f2a2f860c0677,3,Small (2–5),30–77 K (Intermediate),train,6,76.0
+10102,GRP-0955,O|Ca|Cu|Sr|Pr|Hg,Hg0.4Pr1.1Sr2Ca0.5Cu2O6.9,b58218ccc86a8b83,3,Small (2–5),30–77 K (Intermediate),train,6,60.0
+10109,GRP-1094,Ge|Ba,Ba6Ge25,ca3091557c590a6e,4,Small (2–5),< 10 K (Low-Tc),train,2,0.24
+10167,GRP-1670,Ru,Ru1,4a6398bfec52aec3,2,Small (2–5),< 10 K (Low-Tc),train,1,0.509
+10250,GRP-1359,C|W,C1W2,f4fd39b70c726752,9,Medium (6–20),< 10 K (Low-Tc),val,2,2.74
+10256,GRP-1902,S|Sr|Ta,Sr0.2Ta1S2,136d04bf93e543f7,3,Small (2–5),< 10 K (Low-Tc),train,3,2.8
+10350,GRP-0345,O|Ca|Cu|Ba|Er,Er0.8Ca0.2Ba2Cu3O,221b1bef832e3826,13,Medium (6–20),>= 77 K (High-Tc / LN2),test,5,78.5
+10351,GRP-0345,O|Ca|Cu|Ba|Er,Er0.75Ca0.25Ba2Cu3O,e7d6a71e4dc1c2e7,13,Medium (6–20),30–77 K (Intermediate),test,5,71.6
+10352,GRP-0345,O|Ca|Cu|Ba|Er,Er0.7Ca0.3Ba2Cu3O,15f92cee48576dd4,13,Medium (6–20),30–77 K (Intermediate),test,5,75.7
+10589,GRP-2040,Li|N|Cl|Zr,Li0.06Zr1N1Cl1,34e5594740f299e2,19,Medium (6–20),10–30 K (Conventional),train,4,15.2
+10608,GRP-1062,O|Cu|Sr|Ru|Sn|Ce|Eu,Ru0.9Sn0.1Sr2Eu1.2Ce0.8Cu2O10,6763e01509b6e38a,2,Small (2–5),30–77 K (Intermediate),train,7,34.6
+10609,GRP-1062,O|Cu|Sr|Ru|Sn|Ce|Eu,Ru0.8Sn0.2Sr2Eu1.2Ce0.8Cu2O10,00746f4fcf2c85e5,2,Small (2–5),30–77 K (Intermediate),train,7,37.0
+10611,GRP-0359,O|Cu|Sr|Sm|Bi,Bi2Sr1.6Sm0.4Cu1O,3eeb98e110b4a96b,4,Small (2–5),10–30 K (Conventional),train,5,23.0
+10752,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.9
+10755,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si9.95Ge0.05,e0402b7e82bcf9c2,14,Medium (6–20),< 10 K (Low-Tc),train,4,4.1
+10756,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si9.9Ge0.1,9b15483d1e6a4c72,14,Medium (6–20),< 10 K (Low-Tc),train,4,4.7
+10757,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si9.8Ge0.2,c178bd13abf2cc4d,14,Medium (6–20),< 10 K (Low-Tc),train,4,5.8
+10758,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si9.5Ge0.5,c56d9c6408f64bba,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.0
+10759,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si9Ge1,8cbcf1f6d1420f8e,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.38
+10772,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si8Ge2,3ee2d21ac88dad3e,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.6
+10773,GRP-1091,Si|Ge|Lu|Ir,Lu5Ir4Si6Ge4,350d51783707c8cb,14,Medium (6–20),< 10 K (Low-Tc),train,4,5.1
+10778,GRP-1094,Ge|Ba,Ba8Ge46,77c50ce799c9bfb0,4,Small (2–5),10–30 K (Conventional),train,2,10.0
+10831,GRP-1112,P|Mo|Ru,Mo64Ru16P20,f19e45a9cb5640f7,5,Small (2–5),< 10 K (Low-Tc),val,3,7.31
+10832,GRP-1112,P|Mo|Ru,Mo48Ru32P20,82717e8c1ffd1a81,5,Small (2–5),< 10 K (Low-Tc),val,3,6.18
+10833,GRP-1112,P|Mo|Ru,Mo32Ru48P20,d285d8a43c954830,5,Small (2–5),< 10 K (Low-Tc),val,3,4.68
+10834,GRP-1112,P|Mo|Ru,Mo16Ru64P20,41ff3bf8b775860d,5,Small (2–5),< 10 K (Low-Tc),val,3,3.43
+11004,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,5.9
+11005,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,4.86
+11065,GRP-1160,O|Ti|Sr|Ba,Sr0.925Ba0.075Ti1O3,19931a70109ae82a,4,Small (2–5),< 10 K (Low-Tc),train,4,0.5
+11075,GRP-1160,O|Ti|Sr|Ba,Sr0.95Ba0.05Ti1O3,9a98538bfc73072f,4,Small (2–5),< 10 K (Low-Tc),train,4,0.5
+11111,GRP-1160,O|Ti|Sr|Ba,Sr0.95Ba0.05Ti1O3,9a98538bfc73072f,4,Small (2–5),< 10 K (Low-Tc),train,4,0.55
+11147,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.94Sn0.06,73860cff7ac6d507,9,Medium (6–20),< 10 K (Low-Tc),val,4,1.56
+11216,GRP-1479,Mo|Ir,Ir1Mo3,abc7c3bee78d687a,16,Medium (6–20),< 10 K (Low-Tc),train,2,8.35
+11303,GRP-1222,Al|Nb|Sb,Al0.9Nb3Sb0.1,e6840e3aa52f8ec9,2,Small (2–5),10–30 K (Conventional),train,3,18.06
+11304,GRP-1222,Al|Nb|Sb,Al0.95Nb3Sb0.5,18abd162bf87caa2,2,Small (2–5),10–30 K (Conventional),train,3,17.81
+11548,GRP-2890,Pd|Te|Bi,Bi1Pd1Te1,1eb86e578a0b8b59,2,Small (2–5),< 10 K (Low-Tc),train,3,1.2
+11638,GRP-1359,C|W,C1W2,f4fd39b70c726752,9,Medium (6–20),< 10 K (Low-Tc),val,2,5.2
+11639,GRP-1359,C|W,C1W2,f4fd39b70c726752,9,Medium (6–20),< 10 K (Low-Tc),val,2,4.05
+11640,GRP-1359,C|W,C1W2,f4fd39b70c726752,9,Medium (6–20),< 10 K (Low-Tc),val,2,3.35
+11641,GRP-1359,C|W,C0.46W0.54,79c874dd8e740600,9,Medium (6–20),< 10 K (Low-Tc),val,2,9.0
+11642,GRP-1359,C|W,C0.55W0.45,fe02440c2cff45af,9,Medium (6–20),< 10 K (Low-Tc),val,2,8.1
+11643,GRP-1359,C|W,C0.5W0.5,97a95b21b41d5abf,9,Medium (6–20),10–30 K (Conventional),val,2,10.0
+11967,GRP-1479,Mo|Ir,Ir1Mo1,ea797c266176a712,16,Medium (6–20),< 10 K (Low-Tc),train,2,1.85
+11968,GRP-1479,Mo|Ir,Ir1Mo1,ea797c266176a712,16,Medium (6–20),< 10 K (Low-Tc),train,2,8.8
+11969,GRP-1479,Mo|Ir,Ir0.26Mo0.74,a6a654dafd052680,16,Medium (6–20),< 10 K (Low-Tc),train,2,6.7
+11970,GRP-1479,Mo|Ir,Ir1Mo3,abc7c3bee78d687a,16,Medium (6–20),< 10 K (Low-Tc),train,2,8.8
+12002,GRP-1495,Te|Ir,Ir0.5Te0.5,d7e17046057ae949,5,Small (2–5),< 10 K (Low-Tc),train,2,3.0
+12003,GRP-1495,Te|Ir,Ir1Te3,ec3982c4a54d5c0e,5,Small (2–5),< 10 K (Low-Tc),train,2,1.18
+12034,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,3.3
+12084,GRP-2403,Mg|S|Mo,Mg0.9Mo5.1S6,2fb51d175066b192,2,Small (2–5),< 10 K (Low-Tc),train,3,2.5
+12198,GRP-2294,N|V|Nb,N1Nb0.9V0.1,9594607e12ca9329,6,Medium (6–20),< 10 K (Low-Tc),test,3,6.6
+12440,GRP-1630,Zr|Pb,Pb1Zr3,e9ae5117900de87f,2,Small (2–5),< 10 K (Low-Tc),train,2,0.76
+12441,GRP-1630,Zr|Pb,Pb3Zr5,8e42871d9b8a26ec,2,Small (2–5),< 10 K (Low-Tc),train,2,4.6
+12553,GRP-1670,Ru,Ru1,4a6398bfec52aec3,2,Small (2–5),< 10 K (Low-Tc),train,1,0.493
+12584,GRP-1677,Sc|Zr,Sc0.01Zr0.99,33bdeb304d67a510,3,Small (2–5),< 10 K (Low-Tc),train,2,0.32
+12585,GRP-1677,Sc|Zr,Sc0.05Zr0.95,bba09882a2c7b165,3,Small (2–5),< 10 K (Low-Tc),train,2,0.11
+12586,GRP-1677,Sc|Zr,Sc0.07Zr0.93,a4d364358c30f7d2,3,Small (2–5),< 10 K (Low-Tc),train,2,0.08
+12588,GRP-1678,V|Sb,Sb0.03V0.97,5908ba55f3f56458,5,Small (2–5),< 10 K (Low-Tc),train,2,2.63
+12589,GRP-1678,V|Sb,Sb1V3,75e6914c069287a6,5,Small (2–5),< 10 K (Low-Tc),train,2,0.8
+12777,GRP-1160,O|Ti|Sr|Ba,Ba0.1Sr0.9Ti1O3,5883830a146658e3,4,Small (2–5),< 10 K (Low-Tc),train,4,0.1
+12977,GRP-1785,Co|Nb|Rh,Nb3Rh0.95Co0.05,848c8f76f35d5447,3,Small (2–5),< 10 K (Low-Tc),train,3,1.96
+12978,GRP-1785,Co|Nb|Rh,Nb3Rh0.98Co0.02,353c79a0258e431f,3,Small (2–5),< 10 K (Low-Tc),train,3,2.28
+13000,GRP-1785,Co|Nb|Rh,Nb3Rh0.9Co0.1,70ba228b0bad0e3a,3,Small (2–5),< 10 K (Low-Tc),train,3,1.9
+13009,GRP-1788,Nb|Rh|Os,Nb3Rh0.7Os0.3,ea714a1b53d73a95,4,Small (2–5),< 10 K (Low-Tc),train,3,1.7
+13010,GRP-1788,Nb|Rh|Os,Nb3Rh0.9Os0.1,9b7e3256d3fd07b5,4,Small (2–5),< 10 K (Low-Tc),train,3,2.3
+13011,GRP-1788,Nb|Rh|Os,Nb3Rh0.95Os0.05,c066b2e9e888e7c2,4,Small (2–5),< 10 K (Low-Tc),train,3,2.39
+13012,GRP-1788,Nb|Rh|Os,Nb3Rh0.98Os0.02,b72255d6f3bbf7bc,4,Small (2–5),< 10 K (Low-Tc),train,3,2.42
+13136,GRP-1359,C|W,C1W1,97a95b21b41d5abf,9,Medium (6–20),< 10 K (Low-Tc),val,2,1.0
+13207,GRP-1479,Mo|Ir,Ir1Mo3,abc7c3bee78d687a,16,Medium (6–20),< 10 K (Low-Tc),train,2,6.8
+13304,GRP-1678,V|Sb,Sb0.01V0.99,1638458f2873720e,5,Small (2–5),< 10 K (Low-Tc),train,2,3.76
+13397,GRP-1865,Ti|V|Mo,V50Ti40Mo10,8929b3fec99d3899,3,Small (2–5),< 10 K (Low-Tc),train,3,6.2
+13398,GRP-1865,Ti|V|Mo,V50Ti45Mo5,d58b203049fb2499,3,Small (2–5),< 10 K (Low-Tc),train,3,6.9
+13399,GRP-1865,Ti|V|Mo,V50Ti49Mo1,0a01a9420999b57f,3,Small (2–5),< 10 K (Low-Tc),train,3,6.9
+13545,GRP-1902,S|Sr|Ta,Sr1Ta2S5,c4eec07885ab0ea3,3,Small (2–5),< 10 K (Low-Tc),train,3,2.75
+13650,GRP-1923,Ge|In|Sn|Te,Sn0.9405Ge0.0095In0.05Te1,ca8d5c424b2fcf15,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.61
+13651,GRP-1923,Ge|In|Sn|Te,Sn0.9215Ge0.0285In0.05Te1,3f930627cfaa3513,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.74
+13652,GRP-1923,Ge|In|Sn|Te,Sn0.9025Ge0.0475In0.05Te1,0b5fe99caa50a77b,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.72
+13653,GRP-1923,Ge|In|Sn|Te,Sn0.874Ge0.076In0.05Te1,ff10150a07747bba,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.64
+13654,GRP-1923,Ge|In|Sn|Te,Sn0.855Ge0.095In0.05Te1,01aef17d513df4d4,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.48
+13655,GRP-1923,Ge|In|Sn|Te,Sn0.8075Ge0.1425In0.05Te1,df9495d5631190db,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.09
+13656,GRP-1923,Ge|In|Sn|Te,Sn0.76Ge0.19In0.05Te1,6b30dc4e81890f66,14,Medium (6–20),< 10 K (Low-Tc),train,4,0.68
+13658,GRP-1923,Ge|In|Sn|Te,Sn0.798Ge0.042In0.16Te1,dc582d84bdedbc15,14,Medium (6–20),< 10 K (Low-Tc),train,4,2.36
+13659,GRP-1923,Ge|In|Sn|Te,Sn0.756Ge0.084In0.16Te1,4baead45ea850728,14,Medium (6–20),< 10 K (Low-Tc),train,4,2.32
+13660,GRP-1923,Ge|In|Sn|Te,Sn0.714Ge0.126In0.16Te1,a5d6f62893741092,14,Medium (6–20),< 10 K (Low-Tc),train,4,2.23
+13661,GRP-1923,Ge|In|Sn|Te,Sn0.672Ge0.168In0.16Te1,af10183b4dda831b,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.93
+13662,GRP-1923,Ge|In|Sn|Te,Sn0.63Ge0.21In0.16Te1,ea8506db4ab4cf74,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.87
+13663,GRP-1923,Ge|In|Sn|Te,Sn0.588Ge0.252In0.16Te1,b51c3e623c6610ff,14,Medium (6–20),< 10 K (Low-Tc),train,4,1.42
+13664,GRP-1923,Ge|In|Sn|Te,Sn0.504Ge0.336In0.16Te1,9bc6439fdc2d9924,14,Medium (6–20),< 10 K (Low-Tc),train,4,0.42
+13676,GRP-1902,S|Sr|Ta,Sr1Ta2S5,c4eec07885ab0ea3,3,Small (2–5),< 10 K (Low-Tc),train,3,3.16
+13697,GRP-2058,Se|Mo|Cd,Cd1Mo6Se8,68ccd89a97633978,2,Small (2–5),< 10 K (Low-Tc),train,3,2.4
+14091,GRP-1982,S|Mo|Tb,Tb1.2Mo6S8,0ca185444183c1af,3,Small (2–5),< 10 K (Low-Tc),train,3,1.8
+14099,GRP-1982,S|Mo|Tb,Tb1.2Mo6S8,0ca185444183c1af,3,Small (2–5),< 10 K (Low-Tc),train,3,1.4
+14104,GRP-2397,S|Mo|Lu,Lu1.2Mo6S8,f3193f92bbcd26bd,2,Small (2–5),< 10 K (Low-Tc),train,3,1.95
+14175,GRP-2004,B|Na|Mg,Mg0.97Na0.03B2,c2963a193ba7870f,4,Small (2–5),30–77 K (Intermediate),train,3,38.0
+14176,GRP-2004,B|Na|Mg,Mg0.93Na0.07B2,cfd7a85b22c6f546,4,Small (2–5),30–77 K (Intermediate),train,3,38.0
+14177,GRP-2004,B|Na|Mg,Mg0.85Na0.15B2,1991067da4107850,4,Small (2–5),30–77 K (Intermediate),train,3,38.0
+14178,GRP-2004,B|Na|Mg,Mg0.8Na0.2B2,877e13c7d3747746,4,Small (2–5),30–77 K (Intermediate),train,3,38.0
+14233,GRP-1112,P|Mo|Ru,Mo1Ru1P1,571a9d92713c25fb,5,Small (2–5),10–30 K (Conventional),val,3,15.5
+14250,GRP-2021,Mg|Co|Ni,Mg1Co1Ni2.97Co0.03,404c09553bb7fb48,4,Small (2–5),< 10 K (Low-Tc),train,3,6.7
+14251,GRP-2021,Mg|Co|Ni,Mg1Co1Ni2.94Co0.06,416d16842e5e2478,4,Small (2–5),< 10 K (Low-Tc),train,3,6.0
+14252,GRP-2021,Mg|Co|Ni,Mg1Co1Ni2.91Co0.09,01ae398fe620e659,4,Small (2–5),< 10 K (Low-Tc),train,3,6.0
+14304,GRP-2039,Li|N|Cl|Zr|Hf,Li1Hf0.7Zr0.3N1Cl1,facb6afcf2aa4428,3,Small (2–5),10–30 K (Conventional),train,5,22.6
+14305,GRP-2039,Li|N|Cl|Zr|Hf,Li1Hf0.5Zr0.5N1Cl1,ada2872052a5074f,3,Small (2–5),10–30 K (Conventional),train,5,21.0
+14306,GRP-2039,Li|N|Cl|Zr|Hf,Li1Hf0.2Zr0.8N1Cl1,011667f91ee52541,3,Small (2–5),10–30 K (Conventional),train,5,18.2
+14307,GRP-2040,Li|N|Cl|Zr,Li1Zr1N1Cl1,3ee9aa46754fee80,19,Medium (6–20),10–30 K (Conventional),train,4,14.4
+14341,GRP-2021,Mg|Co|Ni,Mg1Co1Ni3,d74081c40e0070a8,4,Small (2–5),< 10 K (Low-Tc),train,3,7.63
+14360,GRP-2058,Se|Mo|Cd,Cd1.3Mo6Se7.5,b3a7b5ff1fd6b69b,2,Small (2–5),< 10 K (Low-Tc),train,3,2.5
+14367,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.8
+14371,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.72
+14434,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.76
+14533,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.88
+14593,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.77
+14613,GRP-2128,Si|Ca|Ga,Ca1Ga1Si1,e0784bcc4baa6937,5,Small (2–5),< 10 K (Low-Tc),train,3,4.3
+14614,GRP-2128,Si|Ca|Ga,Ca1Ga0.74Si1.26,c8d279c9fc623c3b,5,Small (2–5),< 10 K (Low-Tc),train,3,3.5
+14630,GRP-2156,S,S1,6277516fa70bdcce,2,Small (2–5),10–30 K (Conventional),train,1,12.0
+14875,GRP-2156,S,S1,6277516fa70bdcce,2,Small (2–5),10–30 K (Conventional),train,1,14.0
+14948,GRP-2176,Y|In|Pb,Y1In2.25Pb0.75,60d5f109239d16f3,3,Small (2–5),< 10 K (Low-Tc),train,3,0.6
+14949,GRP-2176,Y|In|Pb,Y1In1.5Pb1.5,6fb36e8ffe08aed8,3,Small (2–5),< 10 K (Low-Tc),train,3,1.0
+14950,GRP-2176,Y|In|Pb,Y1In0.75Pb2.25,40be5f6330622854,3,Small (2–5),< 10 K (Low-Tc),train,3,1.94
+14972,GRP-2040,Li|N|Cl|Zr,Li0.16Zr1N1Cl1,41e719fed15c112a,19,Medium (6–20),10–30 K (Conventional),train,4,15.0
+14973,GRP-2040,Li|N|Cl|Zr,Li0.14Zr1N1Cl1,e49314cb15bc6c9a,19,Medium (6–20),10–30 K (Conventional),train,4,15.0
+14974,GRP-2040,Li|N|Cl|Zr,Li0.28Zr1N1Cl1,f222105ef3789d7b,19,Medium (6–20),10–30 K (Conventional),train,4,15.2
+14975,GRP-2040,Li|N|Cl|Zr,Li0.55Zr1N1Cl1,b42f875cadf6ebfd,19,Medium (6–20),10–30 K (Conventional),train,4,15.0
+14976,GRP-2040,Li|N|Cl|Zr,Li0.65Zr1N1Cl1,f68c11e94a9236e9,19,Medium (6–20),10–30 K (Conventional),train,4,15.0
+14977,GRP-2040,Li|N|Cl|Zr,Li0.95Zr1N1Cl1,a40688a7d8a8c10c,19,Medium (6–20),10–30 K (Conventional),train,4,13.4
+14978,GRP-2040,Li|N|Cl|Zr,Li1.3Zr1N1Cl1,4a3eba54357bb7d0,19,Medium (6–20),10–30 K (Conventional),train,4,11.0
+14979,GRP-2040,Li|N|Cl|Zr,Li1.4Zr1N1Cl1,f12431147a20c8f1,19,Medium (6–20),10–30 K (Conventional),train,4,10.0
+14998,GRP-2040,Li|N|Cl|Zr,Li0.17Zr1N1Cl1,0ba7e6cb52ad77b0,19,Medium (6–20),10–30 K (Conventional),train,4,14.2
+14999,GRP-2040,Li|N|Cl|Zr,Li0.4Zr1N1Cl1,925993ecff787032,19,Medium (6–20),10–30 K (Conventional),train,4,12.5
+15000,GRP-2040,Li|N|Cl|Zr,Li0.6Zr1N1Cl1,c47cc124660547bf,19,Medium (6–20),10–30 K (Conventional),train,4,11.7
+15041,GRP-2128,Si|Ca|Ga,Ca1Ga1Si1,e0784bcc4baa6937,5,Small (2–5),< 10 K (Low-Tc),train,3,4.05
+15138,GRP-2203,Al|La|Tb,La0.9941Tb0.0059Al2,34dff2ec0f573ca5,6,Medium (6–20),< 10 K (Low-Tc),test,3,1.996
+15139,GRP-2203,Al|La|Tb,La0.9911Tb0.0089Al2,bb97b3a1b385ddfc,6,Medium (6–20),< 10 K (Low-Tc),test,3,1.425
+15348,GRP-1479,Mo|Ir,Ir0.49Mo0.51,3cc40eae55a1b8d6,16,Medium (6–20),< 10 K (Low-Tc),train,2,1.81
+15349,GRP-1479,Mo|Ir,Ir0.66Mo0.34,fcb3c7da91e5c3b3,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.25
+15350,GRP-1479,Mo|Ir,Ir0.71Mo0.29,1679f3cc26efdc0f,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.12
+15351,GRP-1479,Mo|Ir,Ir0.75Mo0.25,f5d30e95031ecaf5,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.13
+15388,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,6.24
+15391,GRP-2253,La|Nd,La0.99Nd0.01,2121351ead10971c,6,Medium (6–20),< 10 K (Low-Tc),val,2,5.18
+15392,GRP-2253,La|Nd,La0.96Nd0.04,289c0588b99e4dac,6,Medium (6–20),< 10 K (Low-Tc),val,2,1.72
+15431,GRP-2253,La|Nd,La0.99Nd0.01,2121351ead10971c,6,Medium (6–20),< 10 K (Low-Tc),val,2,4.65
+15567,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,6.23
+15570,GRP-2253,La|Nd,La0.98Nd0.02,f7eb8875d7c46696,6,Medium (6–20),< 10 K (Low-Tc),val,2,3.94
+15571,GRP-2253,La|Nd,La0.96Nd0.04,289c0588b99e4dac,6,Medium (6–20),< 10 K (Low-Tc),val,2,1.69
+15586,GRP-2294,N|V|Nb,Nb0.95V0.05N0.85,29b7ea63cc242972,6,Medium (6–20),< 10 K (Low-Tc),test,3,7.12
+15587,GRP-2294,N|V|Nb,Nb0.85V0.15N0.92,ea9e4a48f4f4128e,6,Medium (6–20),< 10 K (Low-Tc),test,3,3.88
+15588,GRP-2294,N|V|Nb,Nb0.67V0.33N0.94,9f9b82fbf6d26221,6,Medium (6–20),< 10 K (Low-Tc),test,3,1.86
+15589,GRP-2294,N|V|Nb,Nb0.5V0.5N0.94,15852d0da72a9a23,6,Medium (6–20),< 10 K (Low-Tc),test,3,1.86
+15590,GRP-2294,N|V|Nb,Nb0.25V0.75N0.94,88eb204eb5e29099,6,Medium (6–20),< 10 K (Low-Tc),test,3,2.92
+15670,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,4.94
+15683,GRP-1479,Mo|Ir,Ir0.987Mo0.013,ac09a504c6a5b1c4,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.107
+15684,GRP-1479,Mo|Ir,Ir0.973Mo0.027,871e8bc653912563,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.133
+15685,GRP-1479,Mo|Ir,Ir0.953Mo0.047,31e53bdebf57e787,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.168
+15686,GRP-1479,Mo|Ir,Ir0.9Mo0.1,18d99350780a9bc2,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.29
+15687,GRP-1479,Mo|Ir,Ir0.82Mo0.18,b0f78155b33aaf61,16,Medium (6–20),< 10 K (Low-Tc),train,2,0.5
+16069,GRP-1678,V|Sb,Sb1V3,75e6914c069287a6,5,Small (2–5),< 10 K (Low-Tc),train,2,0.5
+16136,GRP-1678,V|Sb,Sb0.02V0.98,e434aa3578c8f731,5,Small (2–5),< 10 K (Low-Tc),train,2,3.29
+16199,GRP-2063,Si|Lu|Ir,Lu5Ir4Si10,f3d091b74ae01abc,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.91
+16285,GRP-2397,S|Mo|Lu,Lu1Mo6S8,43acb8c61bfb117b,2,Small (2–5),< 10 K (Low-Tc),train,3,2.2
+16299,GRP-2403,Mg|S|Mo,Mg1Mo6S7,cc5dd2892bd8bab5,2,Small (2–5),< 10 K (Low-Tc),train,3,2.72
+16328,GRP-1479,Mo|Ir,Ir1Mo3,abc7c3bee78d687a,16,Medium (6–20),< 10 K (Low-Tc),train,2,8.174
+16343,GRP-1982,S|Mo|Tb,Tb1.2Mo6S8,0ca185444183c1af,3,Small (2–5),< 10 K (Low-Tc),train,3,1.64
+16568,GRP-2453,Nb|Mo|Pd,Mo0.1Nb0.765Pd0.135,8992293c46d190a7,5,Small (2–5),< 10 K (Low-Tc),val,3,1.53
+16569,GRP-2453,Nb|Mo|Pd,Mo0.1Nb0.72Pd0.18,35d073c4d91e24f4,5,Small (2–5),< 10 K (Low-Tc),val,3,1.45
+16570,GRP-2453,Nb|Mo|Pd,Mo0.15Nb0.68Pd0.17,54a2e9e06f88fc11,5,Small (2–5),< 10 K (Low-Tc),val,3,1.22
+16571,GRP-2453,Nb|Mo|Pd,Mo0.2Nb0.64Pd0.16,1be58a74ff89fad0,5,Small (2–5),< 10 K (Low-Tc),val,3,0.94
+16572,GRP-2453,Nb|Mo|Pd,Mo0.2Nb0.608Pd0.192,2789152a51b7ec63,5,Small (2–5),< 10 K (Low-Tc),val,3,1.34
+16617,GRP-2253,La|Nd,La0.98Nd0.02,f7eb8875d7c46696,6,Medium (6–20),< 10 K (Low-Tc),val,2,3.6
+16629,GRP-2462,Sn|La|Ce,La0.9837Ce0.0163Sn3,6a7d016e7fca3e4b,5,Small (2–5),< 10 K (Low-Tc),train,3,4.33
+16630,GRP-2462,Sn|La|Ce,La0.9647Ce0.0333Sn3,a5355cf153edca68,5,Small (2–5),< 10 K (Low-Tc),train,3,3.03
+16631,GRP-2462,Sn|La|Ce,La0.9462Ce0.0538Sn3,0157995301011431,5,Small (2–5),< 10 K (Low-Tc),train,3,1.86
+16632,GRP-2462,Sn|La|Ce,La0.9709Ce0.0291Sn3,636f4a5985e47c5b,5,Small (2–5),< 10 K (Low-Tc),train,3,3.47
+16633,GRP-2462,Sn|La|Ce,La0.9481Ce0.0519Sn3,05e4277df067ed7e,5,Small (2–5),< 10 K (Low-Tc),train,3,1.92
+16837,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,6.06
+16850,GRP-1359,C|W,C1W1,97a95b21b41d5abf,9,Medium (6–20),< 10 K (Low-Tc),val,2,9.93
+17080,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,5.0
+17088,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,4.9
+17089,GRP-1147,La,La1,5b9e95a7424e1579,10,Medium (6–20),< 10 K (Low-Tc),test,1,6.0
+17091,GRP-2537,Si|Fe|Tm|Lu,Tm0.9Lu0.1Fe3Si5,1c4031f5ae9b433f,3,Small (2–5),< 10 K (Low-Tc),test,4,1.65
+17092,GRP-2537,Si|Fe|Tm|Lu,Tm0.8Lu0.2Fe3Si5,24bfdb9838a55bdb,3,Small (2–5),< 10 K (Low-Tc),test,4,2.79
+17125,GRP-1094,Ge|Ba,Ba1Ge2,5be2fa4df1e0113e,4,Small (2–5),< 10 K (Low-Tc),train,2,4.93
+17142,GRP-2040,Li|N|Cl|Zr,Li0.18Zr1N1Cl1,83c9f2a606488243,19,Medium (6–20),10–30 K (Conventional),train,4,11.6
+17189,GRP-2571,Ge|Ba|Pt,Ba1Pt4Ge12,b27a577d2432337d,5,Small (2–5),< 10 K (Low-Tc),train,3,5.35
+17207,GRP-3016,Ge|Pr|Pt,Pr1Pt4Ge12,8016387d6938ec51,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.91
+17209,GRP-2571,Ge|Ba|Pt,Ba1Pt4Ge12,b27a577d2432337d,5,Small (2–5),< 10 K (Low-Tc),train,3,5.0
+17272,GRP-2203,Al|La|Tb,La0.9985Tb0.0015Al2,c8731da00445b045,6,Medium (6–20),< 10 K (Low-Tc),test,3,2.9
+17273,GRP-2203,Al|La|Tb,La0.996Tb0.004Al2,c6b2b91cf41a17ab,6,Medium (6–20),< 10 K (Low-Tc),test,3,2.4
+17274,GRP-2203,Al|La|Tb,La0.992Tb0.008Al2,530a66a1ba34eefd,6,Medium (6–20),< 10 K (Low-Tc),test,3,1.61
+17275,GRP-2203,Al|La|Tb,La0.988Tb0.012Al2,57c3a0342b464236,6,Medium (6–20),< 10 K (Low-Tc),test,3,0.94
+17519,GRP-2571,Ge|Ba|Pt,Ba1Pt4Ge12,b27a577d2432337d,5,Small (2–5),< 10 K (Low-Tc),train,3,5.03
+17526,GRP-2723,Ca|Fe|As,Ca1Fe2As2,894ccdc3c5028c51,2,Small (2–5),10–30 K (Conventional),train,3,12.0
+17828,GRP-2734,O|Fe|As|Sr|Pr,Pr0.75Sr0.25Fe1As1O1,3d6f0a5c6c758fa8,10,Medium (6–20),10–30 K (Conventional),train,5,16.3
+17838,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.4P0.6,71f0a6a40357f8d7,12,Medium (6–20),10–30 K (Conventional),test,4,26.0
+18009,GRP-2723,Ca|Fe|As,Ca1Fe2As2,894ccdc3c5028c51,2,Small (2–5),10–30 K (Conventional),train,3,11.6
+18020,GRP-2040,Li|N|Cl|Zr,Li0.1Zr1N1Cl1,95a514f5924d2fa4,19,Medium (6–20),10–30 K (Conventional),train,4,14.0
+18021,GRP-2040,Li|N|Cl|Zr,Li0.28Zr1N1Cl1,f222105ef3789d7b,19,Medium (6–20),10–30 K (Conventional),train,4,11.6
+18033,GRP-2128,Si|Ca|Ga,Ca1Ga1Si1,e0784bcc4baa6937,5,Small (2–5),< 10 K (Low-Tc),train,3,4.4
+18071,GRP-2734,O|Fe|As|Sr|Pr,Pr0.95Sr0.05Fe1As1O1,208ed2ff10d24415,10,Medium (6–20),< 10 K (Low-Tc),train,5,4.86
+18072,GRP-2734,O|Fe|As|Sr|Pr,Pr0.9Sr0.1Fe1As1O1,5739b14799996d8b,10,Medium (6–20),10–30 K (Conventional),train,5,12.8
+18073,GRP-2734,O|Fe|As|Sr|Pr,Pr0.85Sr0.15Fe1As1O1,6fc322a2e7d96957,10,Medium (6–20),10–30 K (Conventional),train,5,15.5
+18074,GRP-2734,O|Fe|As|Sr|Pr,Pr0.75Sr0.25Fe1As1O1,3d6f0a5c6c758fa8,10,Medium (6–20),10–30 K (Conventional),train,5,16.2
+18297,GRP-2040,Li|N|Cl|Zr,Li0.16Zr1N1Cl1,41e719fed15c112a,19,Medium (6–20),10–30 K (Conventional),train,4,12.6
+18320,GRP-2778,In|Te|Tl|Pb,Pb0.985Tl0.01In0.005Te1,7b5a9abda46d01d7,2,Small (2–5),< 10 K (Low-Tc),train,4,0.954
+18321,GRP-2778,In|Te|Tl|Pb,Pb0.982Tl0.01In0.008Te1,66be8ebe6ed62d6e,2,Small (2–5),< 10 K (Low-Tc),train,4,0.818
+18344,GRP-2734,O|Fe|As|Sr|Pr,Pr0.8Sr0.2Fe1As1O1,8a595b4b8576ad1f,10,Medium (6–20),10–30 K (Conventional),train,5,15.8
+18496,GRP-2816,B|C|Ni|Dy|Tm,Dy0.9Tm0.1Ni2B2C1,39d3ba4240d242ea,6,Medium (6–20),< 10 K (Low-Tc),test,5,4.55
+18497,GRP-2816,B|C|Ni|Dy|Tm,Dy0.85Tm0.15Ni2B2C1,844aebcd233e4f42,6,Medium (6–20),< 10 K (Low-Tc),test,5,2.3
+18498,GRP-2816,B|C|Ni|Dy|Tm,Dy0.8Tm0.2Ni2B2C1,78546da5c9bc210e,6,Medium (6–20),< 10 K (Low-Tc),test,5,3.42
+18499,GRP-2816,B|C|Ni|Dy|Tm,Dy0.6Tm0.4Ni2B2C1,7bf0770e2a650cf0,6,Medium (6–20),< 10 K (Low-Tc),test,5,5.77
+18500,GRP-2816,B|C|Ni|Dy|Tm,Dy0.4Tm0.6Ni2B2C1,4564ecb922b98766,6,Medium (6–20),< 10 K (Low-Tc),test,5,9.0
+18501,GRP-2816,B|C|Ni|Dy|Tm,Dy0.2Tm0.8Ni2B2C1,e6dfef63cea10815,6,Medium (6–20),< 10 K (Low-Tc),test,5,9.75
+18536,GRP-2818,Se|Nb|La,La1.14Nb1Se3.14,64bfe77932595a73,2,Small (2–5),< 10 K (Low-Tc),train,3,1.32
+18537,GRP-2818,Se|Nb|La,La1.14Nb2Se5.14,127cf3e8ec15fa07,2,Small (2–5),< 10 K (Low-Tc),train,3,5.3
+18576,GRP-2040,Li|N|Cl|Zr,Li0.13Zr1N1Cl1,c3591ebd6b8302ae,19,Medium (6–20),10–30 K (Conventional),train,4,12.2
+18577,GRP-2040,Li|N|Cl|Zr,Li0.05Zr1N1Cl1,0342e03872a0c4e2,19,Medium (6–20),10–30 K (Conventional),train,4,15.0
+18618,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.92Sn0.08,263624b25ddf6e30,9,Medium (6–20),< 10 K (Low-Tc),val,4,1.22
+18619,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.9Sn0.1,2bf61cecbbe15dfd,9,Medium (6–20),< 10 K (Low-Tc),val,4,1.02
+18620,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.88Sn0.12,d57ff628507255a0,9,Medium (6–20),< 10 K (Low-Tc),val,4,0.81
+18621,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.86Sn0.14,0394bb2e716e25f4,9,Medium (6–20),< 10 K (Low-Tc),val,4,0.556
+18730,GRP-0716,Co|In|Sn|Ce,Ce1Co1In4.996Sn0.004,d4b4ef0adca5c1f4,9,Medium (6–20),< 10 K (Low-Tc),val,4,2.21
+18824,GRP-2734,O|Fe|As|Sr|Pr,Pr0.8Sr0.2Fe1As1O1,8a595b4b8576ad1f,10,Medium (6–20),10–30 K (Conventional),train,5,14.0
+18870,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.7P0.3,d3b1d25db6538440,12,Medium (6–20),10–30 K (Conventional),test,4,21.0
+18871,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.68P0.32,ae9615fae1feac03,12,Medium (6–20),10–30 K (Conventional),test,4,22.0
+18872,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.6P0.4,bf597c1380403457,12,Medium (6–20),10–30 K (Conventional),test,4,29.0
+18873,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.46P0.54,ac10140e1215247c,12,Medium (6–20),10–30 K (Conventional),test,4,26.0
+18876,GRP-2932,Fe|Se|Rb,Rb0.88Fe1.81Se2,ae23d1ffc383ce68,16,Medium (6–20),30–77 K (Intermediate),train,3,30.6
+18882,GRP-2871,P|Fe|As|Eu,Eu1Fe1As1.64P0.36,dc8fbb62f29657b4,12,Medium (6–20),10–30 K (Conventional),test,4,28.0
+18985,GRP-2890,Pd|Te|Bi,Pd0.5Bi2Te3,475aa16ee356fb87,2,Small (2–5),< 10 K (Low-Tc),train,3,5.5
+19139,GRP-2734,O|Fe|As|Sr|Pr,Pr0.8Sr0.2Fe1As1O1,8a595b4b8576ad1f,10,Medium (6–20),10–30 K (Conventional),train,5,15.0
+19184,GRP-2932,Fe|Se|Rb,Rb0.88Fe1.81Se2,ae23d1ffc383ce68,16,Medium (6–20),30–77 K (Intermediate),train,3,32.0
+19190,GRP-2932,Fe|Se|Rb,Rb0.8Fe1.7Se2,405b72a5fa9eff44,16,Medium (6–20),30–77 K (Intermediate),train,3,31.75
+19235,GRP-2932,Fe|Se|Rb,Rb0.8Fe2Se2,a39b06fd45a96b44,16,Medium (6–20),30–77 K (Intermediate),train,3,31.75
+19266,GRP-2932,Fe|Se|Rb,Rb0.653Fe1.532Se2,f0a8c043ee1ebe5a,16,Medium (6–20),30–77 K (Intermediate),train,3,30.9
+19267,GRP-2932,Fe|Se|Rb,Rb0.796Fe1.596Se2,665d8cb96e6329e6,16,Medium (6–20),30–77 K (Intermediate),train,3,32.4
+19268,GRP-2932,Fe|Se|Rb,Rb0.801Fe1.602Se2,9bc92495dc9d015c,16,Medium (6–20),30–77 K (Intermediate),train,3,32.4
+19269,GRP-2932,Fe|Se|Rb,Rb0.74Fe1.6Se2,61ffd41c7f342265,16,Medium (6–20),30–77 K (Intermediate),train,3,32.4
+19270,GRP-2932,Fe|Se|Rb,Rb2Fe4Se5,0caeb71428241cc7,16,Medium (6–20),30–77 K (Intermediate),train,3,32.0
+19272,GRP-2932,Fe|Se|Rb,Rb0.76Fe1.62Se2,dbf5ffc817e36175,16,Medium (6–20),10–30 K (Conventional),train,3,29.5
+19273,GRP-2932,Fe|Se|Rb,Rb0.8Fe1.68Se2,292b25b88814dd15,16,Medium (6–20),30–77 K (Intermediate),train,3,32.0
+19464,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.58P0.42,72bb4942a720ae36,12,Medium (6–20),10–30 K (Conventional),test,4,29.0
+19484,GRP-2932,Fe|Se|Rb,Rb0.77Fe1.61Se2,69cd0bb5ec0566b5,16,Medium (6–20),30–77 K (Intermediate),train,3,32.6
+19508,GRP-2932,Fe|Se|Rb,Rb0.8Fe2Se2,a39b06fd45a96b44,16,Medium (6–20),30–77 K (Intermediate),train,3,31.05
+19532,GRP-2932,Fe|Se|Rb,Rb0.8Fe1.6Se2,0caeb71428241cc7,16,Medium (6–20),30–77 K (Intermediate),train,3,32.4
+19559,GRP-2063,Si|Lu|Ir,Lu2Ir3Si5,a6252d10a89147f7,9,Medium (6–20),< 10 K (Low-Tc),train,3,5.55
+19560,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.98Ge0.02,f7b5cd318a9cad06,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.32
+19561,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.95Ge0.05,0571c11eb24365c8,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.75
+19562,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.9Ge0.1,4107457dd60ab329,14,Medium (6–20),< 10 K (Low-Tc),train,4,7.74
+19563,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.75Ge0.25,0081cd8776c2c47b,14,Medium (6–20),< 10 K (Low-Tc),train,4,6.2
+19564,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.5Ge0.5,31c91292027bacf2,14,Medium (6–20),< 10 K (Low-Tc),train,4,5.2
+19565,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4.25Ge0.75,a936736b2e8c4b24,14,Medium (6–20),< 10 K (Low-Tc),train,4,4.6
+19566,GRP-1091,Si|Ge|Lu|Ir,Lu2Ir3Si4Ge1,42e134c9cb61645b,14,Medium (6–20),< 10 K (Low-Tc),train,4,3.6
+19614,GRP-3016,Ge|Pr|Pt,Pr2Pt3Ge5,d31f9e0cf575f8b5,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.8
+19673,GRP-3016,Ge|Pr|Pt,Pr1Pt4Ge12,8016387d6938ec51,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.8
+19733,GRP-2128,Si|Ca|Ga,Ca1Ga1Si1,e0784bcc4baa6937,5,Small (2–5),< 10 K (Low-Tc),train,3,4.2
+19782,GRP-2063,Si|Lu|Ir,Lu2Ir3Si5,a6252d10a89147f7,9,Medium (6–20),< 10 K (Low-Tc),train,3,3.3
+19839,GRP-3016,Ge|Pr|Pt,Pr1Pt4Ge12,8016387d6938ec51,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.9
+19841,GRP-3052,B|V|Zr,Zr0.99V0.01B2,e8f4ca887b770826,3,Small (2–5),< 10 K (Low-Tc),test,3,6.4
+19842,GRP-3052,B|V|Zr,Zr0.96V0.04B2,abad4f8384bafa5f,3,Small (2–5),< 10 K (Low-Tc),test,3,8.7
+19843,GRP-3052,B|V|Zr,Zr0.95V0.05B2,b3b81dae2e5cb307,3,Small (2–5),< 10 K (Low-Tc),test,3,8.2
+19844,GRP-1495,Te|Ir,Ir3Te8,42371b49af8653d1,5,Small (2–5),< 10 K (Low-Tc),train,2,1.8
+19889,GRP-3188,Pd|Sb|La,La1Pd2Sb2,e22d6ce1fda2b0af,3,Small (2–5),< 10 K (Low-Tc),val,3,1.3
+19929,GRP-2734,O|Fe|As|Sr|Pr,Pr0.65Sr0.35Fe1As1O1,e543cc28d233a9b7,10,Medium (6–20),10–30 K (Conventional),train,5,16.5
+19932,GRP-1495,Te|Ir,Ir0.95Te2,d1515ae63ee4aa15,5,Small (2–5),< 10 K (Low-Tc),train,2,4.68
+19982,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.7P0.3,d3b1d25db6538440,12,Medium (6–20),10–30 K (Conventional),test,4,25.0
+19984,GRP-3016,Ge|Pr|Pt,Pr1Pt4Ge12,8016387d6938ec51,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.92
+19996,GRP-3086,Fe|Se|Br,Fe1Se0.82Br0.18,d91438bbf30b0741,3,Small (2–5),< 10 K (Low-Tc),train,3,5.0
+19997,GRP-3086,Fe|Se|Br,Fe1Se0.8Br0.2,255dc83c83a78762,3,Small (2–5),< 10 K (Low-Tc),train,3,5.0
+19998,GRP-3086,Fe|Se|Br,Fe1Se0.7Br0.3,37ed1c9740054eb6,3,Small (2–5),< 10 K (Low-Tc),train,3,5.0
+20056,GRP-2734,O|Fe|As|Sr|Pr,Pr0.8Sr0.2Fe1As1O1,8a595b4b8576ad1f,10,Medium (6–20),10–30 K (Conventional),train,5,13.6
+20432,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2Bi1S2F0.7O0.3,2c2562b2dfeee19e,15,Medium (6–20),< 10 K (Low-Tc),train,6,4.65
+20433,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.6Sm0.4Bi1S2F0.7O0.3,e667405736314ed0,15,Medium (6–20),< 10 K (Low-Tc),train,6,4.58
+20438,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2Bi1S2F0.5O0.5,be790862c6a6bdaf,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.11
+20439,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.6Sm0.4Bi1S2F0.5O0.5,019b92615491e511,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.32
+20440,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.4Sm0.6Bi1S2F0.5O0.5,ccf11f67a4c81811,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.51
+20443,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2Bi1S2F0.3O0.7,120987dfb432a49f,15,Medium (6–20),< 10 K (Low-Tc),train,6,4.9
+20444,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.6Sm0.4Bi1S2F0.3O0.7,ebe3b4dde4011625,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.19
+20445,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.4Sm0.6Bi1S2F0.3O0.7,f28e9e2a8f478f82,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.38
+20446,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.2Sm0.8Bi1S2F0.3O0.7,e96ea792ecb3115f,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.58
+20480,GRP-3227,F|S|Sr|Ce|Bi,Sr0.5Ce0.5Bi1S2F1,2fa21c4a943bfa2e,3,Small (2–5),< 10 K (Low-Tc),train,5,2.8
+20512,GRP-3188,Pd|Sb|La,La1Pd0.8Sb2,cdd5fc8e417a279a,3,Small (2–5),< 10 K (Low-Tc),val,3,3.25
+20517,GRP-3190,Se|Ir,Ir0.91Se2,82305135c1eca510,3,Small (2–5),< 10 K (Low-Tc),train,2,6.45
+20518,GRP-3190,Se|Ir,Ir0.77Se2,2e33fa07a95221f0,3,Small (2–5),< 10 K (Low-Tc),train,2,3.5
+20519,GRP-1495,Te|Ir,Ir0.93Te2,4a28d064ec146b08,5,Small (2–5),< 10 K (Low-Tc),train,2,4.7
+20580,GRP-3190,Se|Ir,Ir0.94Se2,429ddea5bd8c56e1,3,Small (2–5),< 10 K (Low-Tc),train,2,6.24
+20614,GRP-3188,Pd|Sb|La,La1Pd1Sb2,b860b72f8430ca0b,3,Small (2–5),< 10 K (Low-Tc),val,3,2.7
+20619,GRP-2871,P|Fe|As|Eu,Eu1Fe1.6As2P0.4,34c9c648d6807ae2,12,Medium (6–20),10–30 K (Conventional),test,4,23.5
+20620,GRP-2871,P|Fe|As|Eu,Eu1Fe1.4As2P0.6,7b3decead37ec27a,12,Medium (6–20),10–30 K (Conventional),test,4,28.7
+20621,GRP-2871,P|Fe|As|Eu,Eu1Fe1.2As2P0.8,d563b40b9507cc14,12,Medium (6–20),10–30 K (Conventional),test,4,21.5
+20642,GRP-3227,F|S|Sr|Ce|Bi,Sr0.5Ce0.5F1Bi1S2,2fa21c4a943bfa2e,3,Small (2–5),< 10 K (Low-Tc),train,5,2.7
+20755,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.6Sm0.4F0.3Bi1S2O0.7,ebe3b4dde4011625,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.21
+20756,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2F0.3Bi1S2O0.5,1f5ec6b8f9865991,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.1
+20757,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2F0.3Bi1S2O0.5,1f5ec6b8f9865991,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.3
+20758,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.6Sm0.4F0.3Bi1S2O0.5,ac16ee43bb548640,15,Medium (6–20),< 10 K (Low-Tc),train,6,5.52
+20759,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.4Sm0.6F0.3Bi1S2O0.7,f28e9e2a8f478f82,15,Medium (6–20),< 10 K (Low-Tc),train,6,4.66
+20760,GRP-3177,O|F|S|Nd|Sm|Bi,Nd0.8Sm0.2F0.3Bi1S2O0.7,120987dfb432a49f,15,Medium (6–20),< 10 K (Low-Tc),train,6,4.59
+20770,GRP-2871,P|Fe|As|Eu,Eu1Fe2As1.4P0.6,71f0a6a40357f8d7,12,Medium (6–20),10–30 K (Conventional),test,4,10.0
+20784,GRP-3227,F|S|Sr|Ce|Bi,Sr0.5Ce0.5F1Bi1S2,2fa21c4a943bfa2e,3,Small (2–5),< 10 K (Low-Tc),train,5,2.81
+20796,GRP-1094,Ge|Ba,Ba1Ge3,a4830208e89be080,4,Small (2–5),< 10 K (Low-Tc),train,2,4.0
+20831,GRP-3276,Ca|Fe|Co|As|La,Ca0.8La0.2Fe0.978Co0.022As2,a0f2969c8ed8c758,3,Small (2–5),30–77 K (Intermediate),train,5,37.8
+20832,GRP-3276,Ca|Fe|Co|As|La,Ca0.8La0.2Fe0.9671Co0.0329As2,b7464fae4af57bd9,3,Small (2–5),30–77 K (Intermediate),train,5,36.5
+20833,GRP-3276,Ca|Fe|Co|As|La,Ca0.8La0.2Fe0.9558Co0.0442As2,3f1ad450c9381a43,3,Small (2–5),30–77 K (Intermediate),train,5,35.1
+20858,GRP-2932,Fe|Se|Rb,Rb0.8Fe1.7Se2,405b72a5fa9eff44,16,Medium (6–20),30–77 K (Intermediate),train,3,32.0
+20999,GRP-3016,Ge|Pr|Pt,Pr1Pt4Ge12,8016387d6938ec51,6,Medium (6–20),< 10 K (Low-Tc),train,3,7.85
+21131,GRP-2932,Fe|Se|Rb,Rb0.75Fe1.6Se2,3ba5e40eeaccc930,16,Medium (6–20),30–77 K (Intermediate),train,3,32.0
+21187,GRP-2571,Ge|Ba|Pt,Ba1Pt4Ge12,b27a577d2432337d,5,Small (2–5),< 10 K (Low-Tc),train,3,5.3
+21251,GRP-2571,Ge|Ba|Pt,Ba1Pt4Ge12,b27a577d2432337d,5,Small (2–5),< 10 K (Low-Tc),train,3,4.98
+21258,GRP-2537,Si|Fe|Tm|Lu,Tm0.84Lu0.16Fe3Si5,e5ac4ee8d568708d,3,Small (2–5),< 10 K (Low-Tc),test,4,2.44

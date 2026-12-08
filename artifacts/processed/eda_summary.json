@@ -1,0 +1,113 @@
+{
+  "total_rows": 21263,
+  "num_features": 81,
+  "missing_values_total": 0,
+  "non_finite_values_total": 0,
+  "zero_variance_train_features": [],
+  "overall_target_stats": {
+    "mean_K": 34.4212,
+    "std_K": 34.2544,
+    "median_K": 20.0,
+    "min_K": 0.0002,
+    "max_K": 185.0,
+    "q05_K": 1.06,
+    "q25_K": 5.365,
+    "q75_K": 63.0,
+    "q95_K": 94.0,
+    "skewness": 0.8602
+  },
+  "split_profiles": {
+    "train": {
+      "n_rows": 14822,
+      "row_share": 0.6971,
+      "n_groups": 2417,
+      "group_share": 0.7183,
+      "n_unique_materials": 11092,
+      "target_mean_K": 34.7881,
+      "target_std_K": 34.8933,
+      "target_median_K": 19.8,
+      "target_q25_K": 5.4025,
+      "target_q75_K": 64.0,
+      "target_min_K": 0.001,
+      "target_max_K": 185.0,
+      "num_elements_distribution": {
+        "1": 197,
+        "2": 2312,
+        "3": 2754,
+        "4": 2876,
+        "5": 3818,
+        "6": 2247,
+        "7": 555,
+        "8": 53,
+        "9": 10
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 5366,
+        "30–77 K (Intermediate)": 3375,
+        "10–30 K (Conventional)": 3255,
+        ">= 77 K (High-Tc / LN2)": 2826
+      }
+    },
+    "val": {
+      "n_rows": 3264,
+      "row_share": 0.1535,
+      "n_groups": 445,
+      "group_share": 0.1322,
+      "n_unique_materials": 2112,
+      "target_mean_K": 32.9701,
+      "target_std_K": 31.6575,
+      "target_median_K": 20.2,
+      "target_q25_K": 5.4,
+      "target_q75_K": 59.0,
+      "target_min_K": 0.0006,
+      "target_max_K": 130.0,
+      "num_elements_distribution": {
+        "1": 62,
+        "2": 526,
+        "3": 494,
+        "4": 1249,
+        "5": 733,
+        "6": 171,
+        "7": 22,
+        "8": 7
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 1211,
+        "30–77 K (Intermediate)": 779,
+        "10–30 K (Conventional)": 716,
+        ">= 77 K (High-Tc / LN2)": 558
+      }
+    },
+    "test": {
+      "n_rows": 3177,
+      "row_share": 0.1494,
+      "n_groups": 503,
+      "group_share": 0.1495,
+      "n_unique_materials": 2338,
+      "target_mean_K": 34.2005,
+      "target_std_K": 33.7777,
+      "target_median_K": 20.4,
+      "target_q25_K": 5.2,
+      "target_q75_K": 63.58,
+      "target_min_K": 0.0002,
+      "target_max_K": 134.0,
+      "num_elements_distribution": {
+        "1": 26,
+        "2": 442,
+        "3": 647,
+        "4": 371,
+        "5": 1241,
+        "6": 248,
+        "7": 197,
+        "8": 1,
+        "9": 4
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 1152,
+        "30–77 K (Intermediate)": 742,
+        "10–30 K (Conventional)": 715,
+        ">= 77 K (High-Tc / LN2)": 568
+      }
+    }
+  }
+}

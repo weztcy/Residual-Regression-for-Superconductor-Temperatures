@@ -1,0 +1,169 @@
+{
+  "project": "Residual Regression for Superconductor Temperatures",
+  "smoke_mode": true,
+  "seed": 42,
+  "device_used": "cuda",
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.1+cu126",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "streamlit": "1.68.0"
+    },
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_vram_gb": 6.0
+  },
+  "baselines": {
+    "Median Baseline": {
+      "params": {
+        "strategy": "median"
+      },
+      "duration_sec": 0.002
+    },
+    "Ridge": {
+      "params": {
+        "alpha": 1.0,
+        "tuned_on": "val_mae"
+      },
+      "duration_sec": 0.016
+    },
+    "Gradient Boosting": {
+      "params": {
+        "loss": "absolute_error",
+        "max_leaf_nodes": 31,
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "l2_regularization": 1.0,
+        "tuned_on": "val_mae"
+      },
+      "duration_sec": 0.354
+    }
+  },
+  "selected_plain_mlp": {
+    "run_id": "PlainMLP_Huber_d0.15",
+    "architecture": {
+      "model_type": "PlainMLP",
+      "in_features": 81,
+      "hidden_dim": 64,
+      "dropout": 0.15,
+      "num_layers": 2
+    },
+    "config": {
+      "run_id": "PlainMLP_Huber_d0.15",
+      "model_type": "PlainMLP",
+      "loss_name": "huber",
+      "huber_delta": 5.0,
+      "hidden_dim": 64,
+      "depth": 2,
+      "dropout": 0.15,
+      "lr": 0.001,
+      "max_epochs": 15,
+      "patience": 8,
+      "batch_size": 64
+    },
+    "n_params": 14017,
+    "best_epoch": 15,
+    "best_val_mae": 14.8919,
+    "duration_sec": 4.74
+  },
+  "selected_residual_mlp": {
+    "run_id": "ResMLP_Huber_d0.15",
+    "architecture": {
+      "model_type": "ResidualMLP",
+      "in_features": 81,
+      "hidden_dim": 64,
+      "dropout": 0.15,
+      "num_blocks": 2
+    },
+    "config": {
+      "run_id": "ResMLP_Huber_d0.15",
+      "model_type": "ResidualMLP",
+      "loss_name": "huber",
+      "huber_delta": 5.0,
+      "hidden_dim": 64,
+      "depth": 2,
+      "dropout": 0.15,
+      "lr": 0.001,
+      "max_epochs": 15,
+      "patience": 8,
+      "batch_size": 64
+    },
+    "n_params": 22465,
+    "best_epoch": 15,
+    "best_val_mae": 13.7449,
+    "duration_sec": 0.79
+  },
+  "conformal_calibration": {
+    "method": "split_conformal_abs_residual",
+    "calibrated_on": "val",
+    "target_coverage": 0.9,
+    "finite_sample_quantile_level": 0.923077,
+    "q90_abs_error_K": 64.1387,
+    "nominal_half_width_K": 64.1387,
+    "val_empirical_coverage": 0.9231,
+    "test_empirical_coverage": 0.8507
+  },
+  "best_overall_test_model_by_mae": "Ridge",
+  "residual_mlp_vs_gbdt_test_mae_diff_K": 5.7895,
+  "checkpoint_reload_max_diff_K": 0.0,
+  "test_leaderboard": [
+    {
+      "model": "Ridge",
+      "split": "test",
+      "n_samples": 67,
+      "mae": 10.3826,
+      "rmse": 13.703,
+      "medae": 6.6605,
+      "r2": 0.7605,
+      "mean_bias": -1.5257
+    },
+    {
+      "model": "Gradient Boosting",
+      "split": "test",
+      "n_samples": 67,
+      "mae": 12.5283,
+      "rmse": 14.7701,
+      "medae": 12.1131,
+      "r2": 0.7217,
+      "mean_bias": -0.1501
+    },
+    {
+      "model": "Residual MLP",
+      "split": "test",
+      "n_samples": 67,
+      "mae": 18.3178,
+      "rmse": 31.3859,
+      "medae": 5.1469,
+      "r2": -0.2567,
+      "mean_bias": -14.9432
+    },
+    {
+      "model": "Median Baseline",
+      "split": "test",
+      "n_samples": 67,
+      "mae": 18.5037,
+      "rmse": 31.7757,
+      "medae": 4.955,
+      "r2": -0.2881,
+      "mean_bias": -15.0279
+    },
+    {
+      "model": "Plain MLP",
+      "split": "test",
+      "n_samples": 67,
+      "mae": 18.818,
+      "rmse": 32.8371,
+      "medae": 3.0998,
+      "r2": -0.3756,
+      "mean_bias": -17.2905
+    }
+  ]
+}

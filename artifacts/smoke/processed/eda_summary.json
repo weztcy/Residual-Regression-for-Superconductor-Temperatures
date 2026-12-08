@@ -1,0 +1,104 @@
+{
+  "total_rows": 413,
+  "num_features": 81,
+  "missing_values_total": 0,
+  "non_finite_values_total": 0,
+  "zero_variance_train_features": [],
+  "overall_target_stats": {
+    "mean_K": 18.1192,
+    "std_K": 24.005,
+    "median_K": 6.32,
+    "min_K": 0.001,
+    "max_K": 103.0,
+    "q05_K": 0.5536,
+    "q25_K": 2.72,
+    "q75_K": 23.5,
+    "q95_K": 78.7,
+    "skewness": 1.6846
+  },
+  "split_profiles": {
+    "train": {
+      "n_rows": 281,
+      "row_share": 0.6804,
+      "n_groups": 57,
+      "group_share": 0.76,
+      "n_unique_materials": 239,
+      "target_mean_K": 17.5296,
+      "target_std_K": 22.8552,
+      "target_median_K": 6.38,
+      "target_q25_K": 3.0,
+      "target_q75_K": 23.0,
+      "target_min_K": 0.08,
+      "target_max_K": 103.0,
+      "num_elements_distribution": {
+        "1": 4,
+        "2": 38,
+        "3": 90,
+        "4": 53,
+        "5": 66,
+        "6": 20,
+        "7": 6,
+        "8": 4
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 165,
+        "30–77 K (Intermediate)": 54,
+        "10–30 K (Conventional)": 49,
+        ">= 77 K (High-Tc / LN2)": 13
+      }
+    },
+    "val": {
+      "n_rows": 65,
+      "row_share": 0.1574,
+      "n_groups": 9,
+      "group_share": 0.12,
+      "n_unique_materials": 50,
+      "target_mean_K": 17.278,
+      "target_std_K": 24.291,
+      "target_median_K": 7.31,
+      "target_q25_K": 1.72,
+      "target_q75_K": 17.0,
+      "target_min_K": 0.001,
+      "target_max_K": 90.0,
+      "num_elements_distribution": {
+        "2": 15,
+        "3": 13,
+        "4": 9,
+        "5": 13,
+        "6": 15
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 39,
+        "10–30 K (Conventional)": 15,
+        "30–77 K (Intermediate)": 7,
+        ">= 77 K (High-Tc / LN2)": 4
+      }
+    },
+    "test": {
+      "n_rows": 67,
+      "row_share": 0.1622,
+      "n_groups": 9,
+      "group_share": 0.12,
+      "n_unique_materials": 50,
+      "target_mean_K": 21.4079,
+      "target_std_K": 28.2087,
+      "target_median_K": 6.23,
+      "target_q25_K": 2.42,
+      "target_q75_K": 27.0,
+      "target_min_K": 0.94,
+      "target_max_K": 86.0,
+      "num_elements_distribution": {
+        "1": 10,
+        "3": 23,
+        "4": 15,
+        "5": 19
+      },
+      "temp_regime_distribution": {
+        "< 10 K (Low-Tc)": 42,
+        "10–30 K (Conventional)": 12,
+        ">= 77 K (High-Tc / LN2)": 7,
+        "30–77 K (Intermediate)": 6
+      }
+    }
+  }
+}

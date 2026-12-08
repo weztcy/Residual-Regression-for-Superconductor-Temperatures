@@ -1,0 +1,192 @@
+{
+  "project": "Residual Regression for Superconductor Temperatures",
+  "smoke_mode": true,
+  "seed": 42,
+  "unit_of_observation": "Single superconductor composition record (indexed row paired across train.csv and unique_m.csv)",
+  "target": {
+    "column": "critical_temp",
+    "unit": "K (Kelvin)"
+  },
+  "usage_limitations": "Dataset estimates critical temperature from 81 compositional descriptor statistics. Predictions are dataset-level statistical estimates and require separate experimental validation.",
+  "primary_metrics": [
+    "MAE (K)",
+    "RMSE (K)",
+    "MedAE (K)",
+    "R2"
+  ],
+  "source_sha256": {
+    "train.csv": {
+      "expected_sha256": "4dfb6e3a1f6ffd969e5a5e42f093c4800d1e2a6c8b1e309f8fcd9f23d86952f3",
+      "actual_sha256": "4dfb6e3a1f6ffd969e5a5e42f093c4800d1e2a6c8b1e309f8fcd9f23d86952f3",
+      "matched": true
+    },
+    "unique_m.csv": {
+      "expected_sha256": "b68ae6b55ea8581eff8b1ffba073a899db7e2d2f7f3b781bb0802f643f51e5f7",
+      "actual_sha256": "b68ae6b55ea8581eff8b1ffba073a899db7e2d2f7f3b781bb0802f643f51e5f7",
+      "matched": true
+    }
+  },
+  "correspondence_audit": {
+    "row_count_train": 21263,
+    "row_count_unique_m": 21263,
+    "row_count_match": true,
+    "target_equal_per_index": true,
+    "max_target_abs_diff": 0.0,
+    "number_of_elements_mismatch_count": 0,
+    "mean_atomic_mass_max_abs_diff": 0.010000000000005116,
+    "mean_atomic_mass_median_abs_diff": 0.0,
+    "wtd_mean_atomic_mass_max_abs_diff": 0.010000000000005116,
+    "range_atomic_mass_max_abs_diff": 0.010000000000019327,
+    "correspondence_passed": true
+  },
+  "grouping_audit": {
+    "grouping_strategy": "element_set + identical_material + feature_hash (UnionFind)",
+    "unique_element_sets": 3365,
+    "unique_materials": 15542,
+    "unique_feature_hashes": 15165,
+    "final_connected_groups": 3365,
+    "extra_merges_from_material": 0,
+    "extra_merges_from_feature_hash": 0,
+    "element_merges": 17898
+  },
+  "conflict_audit": {
+    "duplicate_material_formulas": 39,
+    "duplicate_material_extra_rows": 74,
+    "conflicting_temp_materials": 39,
+    "max_material_temp_spread_K": 64.0,
+    "median_material_temp_spread_K": 0.43999999999999995,
+    "duplicate_feature_hashes": 43,
+    "duplicate_feature_hash_extra_rows": 80,
+    "conflicting_temp_feature_hashes": 43,
+    "max_feature_hash_temp_spread_K": 64.0,
+    "top_material_conflicts": [
+      {
+        "material": "Bi2Sr2Ca0.8Ce0.2Cu2O8",
+        "count": 3,
+        "min_temp_K": 17.0,
+        "max_temp_K": 81.0,
+        "spread_K": 64.0,
+        "group_id": "GRP-0334"
+      },
+      {
+        "material": "Bi2Sr2Ca0.9Ce0.1Cu2O8",
+        "count": 3,
+        "min_temp_K": 52.0,
+        "max_temp_K": 90.0,
+        "spread_K": 38.0,
+        "group_id": "GRP-0334"
+      },
+      {
+        "material": "Y0.5La0.3Pr0.2Ba2Cu3O7",
+        "count": 2,
+        "min_temp_K": 21.0,
+        "max_temp_K": 44.8,
+        "spread_K": 23.799999999999997,
+        "group_id": "GRP-0690"
+      },
+      {
+        "material": "Y0.5625La0.3375Pr0.1Ba2Cu3O7",
+        "count": 2,
+        "min_temp_K": 40.0,
+        "max_temp_K": 63.7,
+        "spread_K": 23.700000000000003,
+        "group_id": "GRP-0690"
+      },
+      {
+        "material": "Eu1Fe2As1.4P0.6",
+        "count": 2,
+        "min_temp_K": 10.0,
+        "max_temp_K": 26.0,
+        "spread_K": 16.0,
+        "group_id": "GRP-2871"
+      },
+      {
+        "material": "C1W1",
+        "count": 2,
+        "min_temp_K": 1.0,
+        "max_temp_K": 9.93,
+        "spread_K": 8.93,
+        "group_id": "GRP-1359"
+      },
+      {
+        "material": "Ir1Mo1",
+        "count": 2,
+        "min_temp_K": 1.85,
+        "max_temp_K": 8.8,
+        "spread_K": 6.950000000000001,
+        "group_id": "GRP-1479"
+      },
+      {
+        "material": "Eu1Fe2As1.7P0.3",
+        "count": 2,
+        "min_temp_K": 21.0,
+        "max_temp_K": 25.0,
+        "spread_K": 4.0,
+        "group_id": "GRP-2871"
+      },
+      {
+        "material": "Li0.28Zr1N1Cl1",
+        "count": 2,
+        "min_temp_K": 11.6,
+        "max_temp_K": 15.2,
+        "spread_K": 3.5999999999999996,
+        "group_id": "GRP-2040"
+      },
+      {
+        "material": "La1",
+        "count": 10,
+        "min_temp_K": 3.3,
+        "max_temp_K": 6.24,
+        "spread_K": 2.9400000000000004,
+        "group_id": "GRP-1147"
+      }
+    ]
+  },
+  "leakage_verification": {
+    "group_id_cross_split_count": 0,
+    "element_set_cross_split_count": 0,
+    "material_cross_split_count": 0,
+    "feature_hash_cross_split_count": 0,
+    "leakage_free": true
+  },
+  "row_counts_log": [
+    {
+      "stage": "raw_loaded",
+      "rows": 21263,
+      "note": "Loaded train.csv and unique_m.csv"
+    },
+    {
+      "stage": "after_finite_check",
+      "rows": 21263,
+      "note": "Removed 0 non-finite rows"
+    },
+    {
+      "stage": "smoke_subsample",
+      "rows": 413,
+      "note": "Selected 75 complete groups for smoke run"
+    },
+    {
+      "stage": "final_split_ready",
+      "rows": 413,
+      "note": "train=281, val=65, test=67"
+    }
+  ],
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.1+cu126",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "streamlit": "1.68.0"
+    },
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_vram_gb": 6.0
+  }
+}

@@ -1,0 +1,4 @@
+run_id,model_type,loss_name,huber_delta,hidden_dim,depth,dropout,lr,n_params,best_epoch,epochs_ran,duration_sec,val_mae,val_rmse,val_medae,val_r2,test_mae,test_rmse,test_medae,test_r2,is_selected_residual
+PlainMLP_Huber_d0.15,PlainMLP,huber,5.0,64,2,0.15,0.001,14017,15,15,4.74,14.8919,27.3895,3.7878,-0.2912,18.818,32.8371,3.0998,-0.3756,False
+ResMLP_MSE_d0.15,ResidualMLP,mse,,64,2,0.15,0.001,22465,15,15,0.84,14.0443,25.9994,4.3487,-0.1635,18.2772,31.3711,5.1228,-0.2555,False
+ResMLP_Huber_d0.15,ResidualMLP,huber,5.0,64,2,0.15,0.001,22465,15,15,0.79,13.7449,25.974,3.6429,-0.1612,18.3178,31.3859,5.1469,-0.2567,True

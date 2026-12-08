@@ -1,0 +1,35 @@
+{
+  "method": "Matplotlib + Seaborn (light theme, 200 dpi)",
+  "charts": [
+    {
+      "path": "visualizations/distribusi-suhu.png",
+      "width_px": 3034,
+      "height_px": 1332,
+      "dpi": 200
+    },
+    {
+      "path": "visualizations/profil-grup.png",
+      "width_px": 3034,
+      "height_px": 1331,
+      "dpi": 200
+    },
+    {
+      "path": "visualizations/kurva-training.png",
+      "width_px": 3034,
+      "height_px": 1332,
+      "dpi": 200
+    },
+    {
+      "path": "visualizations/prediksi-vs-aktual.png",
+      "width_px": 3033,
+      "height_px": 1373,
+      "dpi": 200
+    },
+    {
+      "path": "visualizations/mae-per-segmen.png",
+      "width_px": 3134,
+      "height_px": 1373,
+      "dpi": 200
+    }
+  ]
+}
